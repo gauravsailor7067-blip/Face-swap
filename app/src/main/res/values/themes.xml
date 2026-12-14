@@ -1,0 +1,4 @@
+<resources><style name="Theme.FS" parent="Theme.AppCompat.NoActionBar">
+<item name="android:statusBarColor">#0A0E14</item>
+<item name="android:windowBackground">#0A0E14</item>
+</style></resources>
